@@ -16,6 +16,7 @@ const navBarOptions = [
   { name: "about", label: "About", to: "/" },
   { name: "biography", label: "Biography", to: "/biography" },
   { name: "works", label: "Works", to: "/works" },
+  { name: "performances", label: "Performances", to: "/performances" },
   { name: "recordings", label: "Recordings", to: "/recordings" },
   { name: "news", label: "News", to: "/news" },
   { name: "pressNotes", label: "Press Notes", to: "/press-notes" },

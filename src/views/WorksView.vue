@@ -11,13 +11,13 @@
 <script setup lang="ts">
 import BaseTimeline from "../components/BaseTimeline.vue";
 import worksByYear from "../data/worksByYear.json" with { type: "json" };
-import data from "../data/data.json" with { type: "json" };
+import worksData from "../data/worksData.json" with { type: "json" };
 
 const sidebarHeader = "Works By Year";
 
 const categories = [
   ...new Set(
-    data.flatMap((work) =>
+    worksData.flatMap((work) =>
       work.categories
         ? work.categories.split(", ").map((category) => category.trim())
         : [],

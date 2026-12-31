@@ -25,7 +25,8 @@ pnpm-lock.yaml
 *.sw?
 
 # JSON files parsed from Google Drive
-src/data/data.json
+src/data/worksData.json
+src/data/performancesData.json
 src/data/worksByYear.json
 
 # Compiled files
